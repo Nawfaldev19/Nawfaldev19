@@ -1,52 +1,46 @@
 # Nawfal Imran
 
-**Senior Full Stack Developer.** I build complex interactive editors (diagrams, canvases, form and layout builders) and multi-tenant SaaS on React, TypeScript, Ruby on Rails and GraphQL.
+**Senior Full Stack Developer · 4+ years · Available for remote work**
 
-<a href="https://nawfaldev19.github.io"><img src="https://img.shields.io/badge/Visit_my_portfolio-nawfaldev19.github.io_%E2%86%92-B4441A?style=for-the-badge&labelColor=1C1B18" alt="Visit my portfolio: nawfaldev19.github.io" height="36"></a>
+Full-stack developer who takes products from idea to production: design, build and ship. React, TypeScript, Ruby on Rails and GraphQL, on healthcare, clinic and ticketing platforms.
 
-The site is itself a working editor: wire the nodes and it restyles itself.
+<a href="https://nawfaldev19.github.io"><img src="https://img.shields.io/badge/Visit_my_portfolio-nawfaldev19.github.io_%E2%86%92-FF6A2B?style=for-the-badge&labelColor=0F131C" alt="Visit my portfolio: nawfaldev19.github.io" height="36"></a>
 
-I've spent 4+ years making hard UI feel simple: diagram editors that stay smooth on large graphs, booking systems that never double-book, and many organisations sharing one platform without seeing each other's data. I've led a node-based workflow editor on a multi-tenant healthcare data platform, reviewing both frontend and backend work, and I build features end to end on a practice-management platform for clinics.
+## Selected work
 
-## What I've worked on
+- **A finance report about 11× faster** on a field-sales and installation platform: 12,000+ database queries down to about 9, with a before/after comparison that caught 2 regressions before release.
+- **A production diagram editor** on a multi-tenant healthcare data platform (1M+ patient lives, 30–45 physician organisations): planned and shipped the React Flow 11→12 upgrade across three codebases in one same-day release, added 10+ custom node types with their own shapes and content, and took large diagrams from under 10 to 40–56 frames per second (measured with React Scan) with per-node Zustand stores, narrower selectors, memoised nodes, debounced drag and pan, and lazy-loaded content. I also worked deep in Apollo Client's cache: cache policies and direct cache reads and writes.
+- **Tixters** ([tixters.com](https://tixters.com)), a live event-ticketing platform built as a side project with a small team: lead developer and product owner. I built the canvas seat-map engine that became the shared package (three generations, stress-tested with a 5,760-seat venue) and about 86% of the organizer app.
+- **Digital consent, end to end** on a production practice-management platform for clinics: I built the consent-form builder and per-patient consent scheduling (each form repeats on its own cadence: once, every 6 months, yearly or lifetime), with signing without a login and signed PDFs that can't change. I also moved a clinic's records off a system with no export, from extraction tools to production backfill scripts.
+- **An AI delivery workflow** I designed and run: Claude Code agents in six roles per ticket, with a human approval gate at the plan, the change and the merge. 50+ tickets so far.
 
-- **Large diagrams, fast:** took rendering on large ReactFlow diagrams from below 10 FPS to 40–56 FPS by removing the cause of the re-renders (per-node Zustand state, decoupled components, memoisation, debounced drag/pan, lazy loading).
-- **Editor building blocks:** 10+ custom ReactFlow node types with attachable content, plus version history, canvas and export features.
-- **GraphQL on the client:** tuned Apollo Client cache policies and reactive variables for optimistic UI without redundant requests, with typed operations through codegen.
-- **Architecture:** led the move from a monolithic frontend to a modular, reusable component structure.
-- **Tixters** ([tixters.com](https://tixters.com)), an event-ticketing platform: lead developer in a three-person team. I designed and built the venue seat-map editor, then rebuilt it from DOM elements onto a Konva canvas so it holds up for big venues (stress-tested at 5,760 seats), with sections, standing areas, objects and section groups. I wrote about two-thirds of the organiser dashboard and the check-in app.
-- **Clinic SaaS:** built clash-free scheduling (availability checked in real time at booking time, so slots never double-book), a charting questionnaire builder, a consent-form builder, and data migrations.
+## Open-source demos
 
-## Featured work
-
-A few demos I've built, each one a hard problem solved end to end:
+Small public projects with tests, so you can read real code:
 
 | Project | What it shows |
 |---|---|
-| [realtime-reactflow-canvas](https://github.com/Nawfaldev19/realtime-reactflow-canvas) | Several people editing one diagram at once: live cursors, connector routing, version history. React Flow, TypeScript, Rails, Action Cable. **[Live demo](https://live-canvas-web.onrender.com)** |
+| [realtime-reactflow-canvas](https://github.com/Nawfaldev19/realtime-reactflow-canvas) | Several people editing one diagram at once. React Flow, TypeScript, Rails, Action Cable. **[Live demo](https://live-canvas-web.onrender.com)** |
 | [rails-booking-kiosk](https://github.com/Nawfaldev19/rails-booking-kiosk) | Double booking refused by the database itself, plus a front-desk kiosk. Rails 8, GraphQL, PostgreSQL, React |
 | [multitenant-graphql-bookings](https://github.com/Nawfaldev19/multitenant-graphql-bookings) | Several organisations on one system that can never see each other's data. Rails 8, GraphQL, React, TypeScript |
-| [svg-floorplan-studio](https://github.com/Nawfaldev19/svg-floorplan-studio) | A floor-plan editor with an embeddable read-only viewer; every editing rule is a pure, unit-tested reducer. React 19, TypeScript, SVG |
+| [svg-floorplan-studio](https://github.com/Nawfaldev19/svg-floorplan-studio) | A floor-plan editor with an embeddable viewer; every editing rule is a pure, unit-tested reducer. React 19, TypeScript, SVG |
 | [autosave-submission-wizard](https://github.com/Nawfaldev19/autosave-submission-wizard) | A multi-step form that saves as you go; a stale tab can't overwrite a newer save |
-| [react-inclusive-ui](https://github.com/Nawfaldev19/react-inclusive-ui) | Accessible components that work by keyboard and screen reader, with a live docs site |
+| [react-inclusive-ui](https://github.com/Nawfaldev19/react-inclusive-ui) | Accessible components that work by keyboard and screen reader |
 
 Also: [rails-graphql-room-booking](https://github.com/Nawfaldev19/rails-graphql-room-booking) · [graphql-sse-live-feed](https://github.com/Nawfaldev19/graphql-sse-live-feed) · [hashchain-esign](https://github.com/Nawfaldev19/hashchain-esign) · [safe-record-merge](https://github.com/Nawfaldev19/safe-record-merge)
 
 ## How I work with AI
 
-I use Claude Code and Cursor every day, and I build agentic workflows around them: subagents running in parallel, MCP servers and custom skills. The part I care about most is keeping the AI on the rails:
-
-- **Project rules the agents must follow:** I write the coding guidelines (CLAUDE.md) for each app, covering conventions, architecture, testing and what never to touch, so the AI works the project's way, not its own.
-- **Guardrails:** scoped permissions, one agent per file so nothing gets overwritten, and humans in charge of anything irreversible.
-- **Verification:** write the spec, have the tests prove it, cross-check AI code reviews with a second agent, and review every diff before it merges.
-
-AI makes me faster; it doesn't replace the judgement.
+- **AI drafts, I decide.** I plan the work; agents implement it; I review changes against a spec and tests before they merge.
+- **Humans at the gates.** My workflow stops for approval at the plan, the change and the merge.
+- **Rules the agents follow.** I write each project's agent guidelines (CLAUDE.md): conventions, architecture, tests, and what never to touch.
+- **Measured, not claimed.** I quote speed-ups only with a before and after.
 
 ## Stack
 
-- **Frontend:** React, TypeScript, ReactFlow, Konva, Zustand, Redux, Apollo Client, MUI, Tailwind
-- **Backend:** Ruby on Rails, GraphQL, PostgreSQL, Action Cable
-- **Testing:** React Testing Library, Vitest, Playwright, Minitest, RSpec
+- **Frontend:** React, TypeScript, React Flow, Konva, Apollo Client, Zustand, Next.js, MUI
+- **Backend:** Ruby on Rails, GraphQL, PostgreSQL, Action Cable, background jobs
+- **Testing:** RSpec, React Testing Library, Vitest, Playwright
 
 ## Get in touch
 
