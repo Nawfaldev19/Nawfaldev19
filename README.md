@@ -8,11 +8,11 @@ Full-stack developer who takes products from idea to production: design, build a
 
 ## Selected work
 
-- **A finance report about 11× faster** on a field-sales and installation platform: 12,000+ database queries down to about 9, with a before/after comparison that caught 2 regressions before release.
-- **A production diagram editor** on a multi-tenant healthcare data platform (1M+ patient lives, 30–45 physician organisations): planned and shipped the React Flow 11→12 upgrade across three codebases in one same-day release, added 10+ custom node types with their own shapes and content, and took large diagrams from under 10 to 40–56 frames per second (measured with React Scan) with per-node Zustand stores, narrower selectors, memoised nodes, debounced drag and pan, and lazy-loaded content. I also worked deep in Apollo Client's cache: cache policies and direct cache reads and writes.
-- **Tixters** ([tixters.com](https://tixters.com)), a live event-ticketing platform built as a side project with a small team: lead developer and product owner. I built the canvas seat-map engine that became the shared package (three generations, stress-tested with a 5,760-seat venue) and about 86% of the organizer app.
-- **Digital consent, end to end** on a production practice-management platform for clinics: I built the consent-form builder and per-patient consent scheduling (each form repeats on its own cadence: once, every 6 months, yearly or lifetime), with signing without a login and signed PDFs that can't change. I also moved a clinic's records off a system with no export, from extraction tools to production backfill scripts.
-- **An AI delivery workflow** I designed and run: Claude Code agents in six roles per ticket, with a human approval gate at the plan, the change and the merge. 50+ tickets so far.
+- **A finance report about 11× faster** on a field-sales and installation platform: 12,000+ database queries down to about 9, with a before/after comparison that caught 2 regressions before commit.
+- **A production diagram editor** on a multi-tenant healthcare data platform (1M+ patient lives, 30–45 physician organisations): planned and shipped the React Flow 11→12 upgrade across three codebases in one same-day release, built and extended 10+ custom React Flow node types, and took large diagrams from under 10 to 40–56 frames per second (measured with React Scan): I memoised nodes, narrowed selectors and isolated the alignment guides, and worked on the editor's per-node state, debounced drag and lazy loading. I also extended the editor's Zustand state and split components, and worked deep in Apollo Client's cache: cache policies and direct cache reads and writes. 500+ merged PRs I contributed to.
+- **Tixters** ([tixters.com](https://tixters.com)), a live event-ticketing platform built as a side project with a small team: lead developer; I shaped the product with the owner as their direct contact. I built the canvas seat-map engine that became the shared package (three generations, stress-tested with a 5,760-seat venue) and about 86% of the organizer app.
+- **Digital consent, end to end** on a production practice-management platform for clinics: I built the consent-form builder and per-patient consent scheduling (each form repeats on its own cadence: every visit, once, every 6 or 12 months, or lifetime, worked out at runtime per patient), with signing without a login and signed PDFs that can't change. I also moved a clinic's records off a system with no export, from extraction tools to production backfill scripts.
+- **An AI delivery workflow** I designed and run: Claude Code agents in six roles per ticket, with human approval gates at scope, go and ready. 50+ tickets so far.
 
 ## Open-source demos
 
@@ -32,15 +32,15 @@ Also: [rails-graphql-room-booking](https://github.com/Nawfaldev19/rails-graphql-
 ## How I work with AI
 
 - **AI drafts, I decide.** I plan the work; agents implement it; I review changes against a spec and tests before they merge.
-- **Humans at the gates.** My workflow stops for approval at the plan, the change and the merge.
-- **Rules the agents follow.** I write each project's agent guidelines (CLAUDE.md): conventions, architecture, tests, and what never to touch.
+- **Humans at the gates.** My workflow stops for my approval at three gates: scope, go and ready. Colleagues merge my PRs.
+- **Rules the agents follow.** I write the agent guidelines (CLAUDE.md) for the codebases I work in: conventions, architecture, tests, and what never to touch.
 - **Measured, not claimed.** I quote speed-ups only with a before and after.
 
 ## Stack
 
 - **Frontend:** React, TypeScript, React Flow, Konva, Apollo Client, Zustand, Next.js, MUI
 - **Backend:** Ruby on Rails, GraphQL, PostgreSQL, Action Cable, background jobs
-- **Testing:** RSpec, React Testing Library, Vitest, Playwright
+- **Testing:** RSpec, Minitest, React Testing Library, Vitest, Playwright
 
 ## Get in touch
 
